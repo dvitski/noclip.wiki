@@ -1,1 +1,3 @@
 - [[Home|Home]]
+- [[Key Binds|Key-Binds]]
+- [[Config|Config]]
