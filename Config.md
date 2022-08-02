@@ -25,7 +25,7 @@ The config file is stored at `./config/noclip.json5`. It can be reloaded through
       // The maximum value the flight speed scroll can be set to
       "maxSpeed": 4.0,
       // Whether or not to reset the flight speed scroll when disabling noclip mode
-      "resetSpeedOnClip": false,
+      "resetSpeedOnClip": true,
       // Whether speed scrolling is only active when the player is in noclip
       "onlyInNoClip": true
     },
