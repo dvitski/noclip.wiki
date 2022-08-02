@@ -1,3 +1,5 @@
+The config can be accessed in-game when [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) is installed, or through `/noclip config`.
+
 ## Default Config
 ```json5
 {
