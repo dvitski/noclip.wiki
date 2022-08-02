@@ -12,8 +12,7 @@ The noclip mode:
 
 This mod also adds:
 - **bedrock-like snappy flight**
-- the ability to **adjust your flight speed in creative mode**
-- the ability to **reset your flight speed** in any game mode
+- the ability to **adjust/reset your flight speed in any game mode**
 
 ### **All configurable!**
 
