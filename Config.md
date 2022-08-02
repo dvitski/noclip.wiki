@@ -1,6 +1,8 @@
 The config can be accessed in-game when [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) is installed, or through `/noclip config`.
 
-## Default Config
+## Config JSON
+The config file is stored at `./config/noclip.json5`. It can be reloaded through `/noclip config reload`.
+
 ```json5
 {
   // Whether or not the icon displayed at the top-right of the HUD is present
